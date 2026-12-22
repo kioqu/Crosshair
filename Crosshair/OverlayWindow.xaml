@@ -1,0 +1,23 @@
+<Window x:Class="Crosshair.OverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:Crosshair.Controls"
+        Title="Crosshair Overlay"
+        Width="160"
+        Height="160"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ShowInTaskbar="False"
+        ShowActivated="False"
+        Topmost="True"
+        ResizeMode="NoResize"
+        Focusable="False"
+        IsTabStop="False"
+        WindowStartupLocation="Manual"
+        UseLayoutRounding="False"
+        SnapsToDevicePixels="False">
+    <controls:CrosshairCanvas x:Name="CrosshairView"
+                              HorizontalAlignment="Stretch"
+                              VerticalAlignment="Stretch" />
+</Window>
